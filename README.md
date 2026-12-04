@@ -8,7 +8,14 @@ backend     Java · Spring Boot
 databases   Oracle Database 12c · PostgreSQL · MySQL
 cache       Redis
 infra       Linux · Docker
+
+$ cat interests.txt
+data integration   ETL pipelines · schema mapping · Spring JDBC
+schema migration   Flyway
+data replication   Log-based CDC · Debezium
 ```
+
+
 
 ### Open Source
 
