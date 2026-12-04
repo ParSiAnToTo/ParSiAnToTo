@@ -3,10 +3,11 @@ $ whoami
 ParSiAnToTo
 
 $ cat stack.txt
-language    Java
-framework   Spring Boot
-data        PostgreSQL · MySQL · Redis
-tooling     Docker
+frontend    React 19
+backend     Java · Spring Boot
+databases   Oracle Database 12c · PostgreSQL · MySQL
+cache       Redis
+infra       Linux · Docker
 ```
 
 ### Open Source
