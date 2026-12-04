@@ -1,17 +1,19 @@
-# ParSiAnToTo
+```console
+$ whoami
+ParSiAnToTo
 
-```text
-work       private GitLab
-github     open-source contributions / learning projects
+$ cat stack.txt
+language    Java
+framework   Spring Boot
+data        PostgreSQL · MySQL · Redis
+tooling     Docker
 ```
 
 ### Open Source
 
 **libarchive / bsdtar** · `C` `Windows` `NTFS`
 
-| | |
-|---|---|
-| Bug | Windows에서 tar 생성 시 일부 파일 누락 |
-| Root cause | 파일 ID를 읽기·쓰기 경로에서 서로 다른 방식으로 처리 |
-| Contribution | 원인 분석 · 수정 방향 제안 · 커밋 공동 작성 |
-| Links | [Issue #1630 분석](https://github.com/libarchive/libarchive/issues/1630#issuecomment-6220872790) · [Fix PR #3781](https://github.com/libarchive/libarchive/pull/3781) |
+- **Bug** · On Windows, `bsdtar` skipped some files when creating an archive.
+- **Contribution** · Traced the bug to inconsistent file ID handling, proposed a fix, and received co-author credit on the fix commit.
+
+[Root cause analysis · Issue #1630](https://github.com/libarchive/libarchive/issues/1630#issuecomment-6220872790) · [Fix PR #3781](https://github.com/libarchive/libarchive/pull/3781)
